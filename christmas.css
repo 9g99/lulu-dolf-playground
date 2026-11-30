@@ -1,0 +1,8 @@
+/* Christmas seasonal layer; remove link to restore standard. */
+body{background:linear-gradient(180deg,#eaf5ff 0%,#f8fcff 45%,#fff 100%);background-attachment:fixed}
+main{position:relative;z-index:1}.tabs{z-index:3}
+.hero{background:linear-gradient(155deg,#e5f2ff 0%,#c6e1f6 70%,#fff 100%);position:relative;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;opacity:.6;background:url("christmas-landscape.svg") center bottom/cover no-repeat;pointer-events:none}
+body:after{content:"";position:fixed;inset:-100px 0 0;z-index:2;pointer-events:none;background-image:radial-gradient(circle,#fff 0 2px,transparent 3px),radial-gradient(circle,#fff 0 1px,transparent 2px),radial-gradient(circle,#c6dff4 0 1px,transparent 2px);background-size:137px 173px,83px 109px,193px 149px;background-position:12px 20px,45px 10px,70px 30px;opacity:.65;animation:season-snow 15s linear infinite}
+@keyframes season-snow{to{background-position:149px 366px,128px 337px,263px 328px}}
+@media(prefers-reduced-motion:reduce){body:after{animation:none}}
