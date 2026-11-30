@@ -1,0 +1,586 @@
+{
+  "characters_duo": {
+    "size": [
+      654,
+      250
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "sleigh_duo": {
+    "size": [
+      318,
+      207
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "cottage": {
+    "size": [
+      358,
+      260
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "tree": {
+    "size": [
+      204,
+      267
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "snowman": {
+    "size": [
+      190,
+      210
+    ],
+    "alpha": [
+      0,
+      254
+    ]
+  },
+  "gift_group": {
+    "size": [
+      186,
+      161
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "lantern": {
+    "size": [
+      97,
+      146
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "sign": {
+    "size": [
+      104,
+      139
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "fence": {
+    "size": [
+      283,
+      82
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "snowbank": {
+    "size": [
+      146,
+      62
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "holly_bush": {
+    "size": [
+      173,
+      104
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "snow_mound": {
+    "size": [
+      114,
+      63
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "star": {
+    "size": [
+      90,
+      79
+    ],
+    "alpha": [
+      0,
+      252
+    ]
+  },
+  "sparkle": {
+    "size": [
+      57,
+      59
+    ],
+    "alpha": [
+      0,
+      250
+    ]
+  },
+  "shooting_star": {
+    "size": [
+      80,
+      50
+    ],
+    "alpha": [
+      0,
+      251
+    ]
+  },
+  "star_bubble": {
+    "size": [
+      81,
+      79
+    ],
+    "alpha": [
+      0,
+      252
+    ]
+  },
+  "gift": {
+    "size": [
+      84,
+      77
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "candy_cane": {
+    "size": [
+      64,
+      82
+    ],
+    "alpha": [
+      0,
+      251
+    ]
+  },
+  "bell": {
+    "size": [
+      73,
+      82
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "holly": {
+    "size": [
+      80,
+      60
+    ],
+    "alpha": [
+      0,
+      252
+    ]
+  },
+  "snowflake_1": {
+    "size": [
+      65,
+      69
+    ],
+    "alpha": [
+      0,
+      251
+    ]
+  },
+  "snowflake_2": {
+    "size": [
+      67,
+      73
+    ],
+    "alpha": [
+      0,
+      249
+    ]
+  },
+  "snowflake_3": {
+    "size": [
+      60,
+      60
+    ],
+    "alpha": [
+      0,
+      249
+    ]
+  },
+  "snowball": {
+    "size": [
+      59,
+      58
+    ],
+    "alpha": [
+      0,
+      252
+    ]
+  },
+  "platform": {
+    "size": [
+      183,
+      80
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "ice_platform": {
+    "size": [
+      194,
+      82
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "fx_snow": {
+    "size": [
+      235,
+      89
+    ],
+    "alpha": [
+      0,
+      221
+    ]
+  },
+  "fx_sparkles": {
+    "size": [
+      219,
+      90
+    ],
+    "alpha": [
+      0,
+      233
+    ]
+  },
+  "fx_glow": {
+    "size": [
+      234,
+      86
+    ],
+    "alpha": [
+      0,
+      235
+    ]
+  },
+  "fx_trail": {
+    "size": [
+      218,
+      86
+    ],
+    "alpha": [
+      0,
+      240
+    ]
+  },
+  "ui_score": {
+    "size": [
+      148,
+      60
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "ui_gifts": {
+    "size": [
+      116,
+      59
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "ui_hearts": {
+    "size": [
+      148,
+      61
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "ui_progress": {
+    "size": [
+      283,
+      62
+    ],
+    "alpha": [
+      0,
+      252
+    ]
+  },
+  "ui_sound": {
+    "size": [
+      73,
+      67
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "ui_pause": {
+    "size": [
+      75,
+      66
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "ui_restart": {
+    "size": [
+      74,
+      67
+    ],
+    "alpha": [
+      0,
+      254
+    ]
+  },
+  "ui_home": {
+    "size": [
+      74,
+      67
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "ui_wood": {
+    "size": [
+      201,
+      109
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "ui_panel": {
+    "size": [
+      175,
+      110
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "lulu_face_1": {
+    "size": [
+      112,
+      88
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "dolf_face_1": {
+    "size": [
+      116,
+      90
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "lulu_face_2": {
+    "size": [
+      106,
+      81
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "dolf_face_2": {
+    "size": [
+      109,
+      88
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "lulu_face_3": {
+    "size": [
+      113,
+      84
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "dolf_face_3": {
+    "size": [
+      119,
+      84
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "lulu_face_4": {
+    "size": [
+      106,
+      93
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "dolf_face_4": {
+    "size": [
+      114,
+      112
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "sleigh_frame_1": {
+    "size": [
+      81,
+      60
+    ],
+    "alpha": [
+      0,
+      252
+    ]
+  },
+  "sleigh_frame_2": {
+    "size": [
+      74,
+      55
+    ],
+    "alpha": [
+      0,
+      252
+    ]
+  },
+  "sleigh_frame_3": {
+    "size": [
+      86,
+      55
+    ],
+    "alpha": [
+      0,
+      253
+    ]
+  },
+  "sleigh_frame_4": {
+    "size": [
+      71,
+      60
+    ],
+    "alpha": [
+      0,
+      250
+    ]
+  },
+  "cloud_1": {
+    "size": [
+      102,
+      50
+    ],
+    "alpha": [
+      0,
+      252
+    ]
+  },
+  "cloud_2": {
+    "size": [
+      100,
+      48
+    ],
+    "alpha": [
+      0,
+      252
+    ]
+  },
+  "cloud_3": {
+    "size": [
+      104,
+      54
+    ],
+    "alpha": [
+      0,
+      252
+    ]
+  },
+  "cloud_4": {
+    "size": [
+      97,
+      52
+    ],
+    "alpha": [
+      0,
+      252
+    ]
+  },
+  "mountains_repeat": {
+    "size": [
+      2010,
+      69
+    ],
+    "edge_max_difference": 0,
+    "internal_join_max_difference": 0
+  },
+  "forest_repeat": {
+    "size": [
+      2010,
+      64
+    ],
+    "edge_max_difference": 0,
+    "internal_join_max_difference": 0
+  },
+  "village_repeat": {
+    "size": [
+      2010,
+      69
+    ],
+    "edge_max_difference": 0,
+    "internal_join_max_difference": 0
+  }
+}

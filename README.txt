@@ -1,0 +1,1 @@
+Approved sheet v1.0; extraction v0.1. Original alpha retained, low alpha noise removed. Duo is joined in source, not independently separable without reconstruction. FX and UI may retain panel backgrounds. Repeat strips use mirrored halves, exact edge match but visual/gameplay QA pending; not independent transparent parallax layers. Native crop resolution, no upscaling.
