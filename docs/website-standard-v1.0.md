@@ -1,2 +1,5 @@
 # Website Design Standard v1.0
 Approved 2026-11-30. Baseline: design/standard-v1.0. White background, cocoa typography, pastel pink Lulu and blue Dolf, approved embedded Soft Toy masters, five tabs, English UI and Korean descriptions. Hero: Little friends. Big happiness. No eyebrow. Character heading: Meet Friends. Seasonal backgrounds must be removable and preserve layout, character images and functionality. Public beta software version is independent of design standard version.
+
+## Selection controls — approved 2026-11-30
+Keep each option's pastel fill and dark readable text in both states. Selected options use a 3px coordinated darker color stroke; unselected options use a transparent border of equal width. Preserve aria-pressed and keyboard focus. Flight: green #60945B, gold #C29538, rose #CE7185. Themes: iOS blue #7898C9, Android green #60945B. Squishy sound toggle: blue stroke when on, default muted unchanged. Navigation tabs retain their existing navigation treatment; action buttons are not selection controls.
