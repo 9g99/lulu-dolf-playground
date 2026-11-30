@@ -10,9 +10,9 @@
   "theme_color": "#142440",
   "icons": [
     {
-      "src": "icon.svg",
+      "src": "christmas-icon-v2.png",
       "sizes": "any",
-      "type": "image/svg+xml",
+      "type": "image/png",
       "purpose": "any"
     }
   ]
