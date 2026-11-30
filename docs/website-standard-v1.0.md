@@ -1,0 +1,2 @@
+# Website Design Standard v1.0
+Approved 2026-11-30. Baseline: design/standard-v1.0. White background, cocoa typography, pastel pink Lulu and blue Dolf, approved embedded Soft Toy masters, five tabs, English UI and Korean descriptions. Hero: Little friends. Big happiness. No eyebrow. Character heading: Meet Friends. Seasonal backgrounds must be removable and preserve layout, character images and functionality. Public beta software version is independent of design standard version.
