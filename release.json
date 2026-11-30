@@ -1,0 +1,4 @@
+---
+layout: null
+---
+{"version":{{ site.github.build_revision | jsonify }},"files":[{% assign first = true %}{% for f in site.static_files %}{% assign ext = f.extname | downcase %}{% if ext == '.html' or ext == '.css' or ext == '.js' or ext == '.png' or ext == '.svg' or ext == '.webp' or ext == '.jpg' or ext == '.jpeg' or ext == '.gif' or ext == '.webmanifest' or ext == '.ktheme' or ext == '.woff2' or ext == '.mp3' or ext == '.ogg' or ext == '.wav' %}{% unless first %},{% endunless %}{{ f.path | remove_first: '/' | jsonify }}{% assign first = false %}{% endif %}{% endfor %}]}
