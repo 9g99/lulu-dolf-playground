@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "Lulu & Dolf Playground",
+  "short_name": "Santa Flight",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#142440",
+  "theme_color": "#142440",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
