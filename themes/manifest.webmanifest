@@ -1,0 +1,19 @@
+{
+  "id": "./",
+  "name": "KakaoTalk Themes",
+  "short_name": "KakaoTalk Themes",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#142440",
+  "theme_color": "#142440",
+  "icons": [
+    {
+      "src": "../christmas-icon-v2.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
